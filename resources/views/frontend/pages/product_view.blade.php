@@ -1,5 +1,5 @@
 @extends('master')
-
+@section('title', 'Product Details')
 @section('content')
 
     @include('frontend.partials.breadcrump')
